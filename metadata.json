@@ -1,0 +1,6 @@
+{
+  "name": "नीतीश टीचिंग ऑल इंडिया",
+  "description": "मुफ़्त शिक्षा, सबका अधिकार — UKG से 12वीं तक लाइव क्लास, नोट्स, क्विज़ और सूचना बोर्ड।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
